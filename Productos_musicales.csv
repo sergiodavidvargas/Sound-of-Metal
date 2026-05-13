@@ -1,0 +1,101 @@
+ID,Producto,Categoría,Precio
+1,Guitarra Eléctrica Strat,Guitarras eléctricas 🎸,649.99
+2,Piano Digital 88,Pianos 🎹,899.5
+3,Bajo Eléctrico Activo,Bajos eléctricos 🔉,450.75
+4,Teclado Sintetizador,Teclados 🪗,320
+5,Guitarra Acústica Dreadnought,Guitarras acústicas 🪕,289.9
+6,Interfaz Audio USB,Grabación y producción 🎤,159.99
+7,Audífonos Monitoreo,Audífonos 🎧,129
+8,Saxofón Alto,Vientos maderas 🪈,750.45
+9,Trompeta Sib,Vientos metales 🎷,380.2
+10,Batería Acústica,Percusiones 🪇,950
+11,Pedal Overdrive,Accesorios 🎼,85.5
+12,Bajo Acústico,Bajos acústicos 🎻,340.6
+13,Micrófono Condensador,Grabación y producción 🎤,215.3
+14,Guitarra Eléctrica Tele,Guitarras eléctricas 🎸,520
+15,Flauta Travesera,Vientos maderas 🪈,490.8
+16,Trombón Tenor,Vientos metales 🎷,560
+17,Set Platillos,Percusiones 🪇,275.4
+18,Estuche Rígido Guitarra,Accesorios 🎼,115
+19,Amplificador Bajo,Bajos eléctricos 🔉,199.99
+20,Guitarra 12 Cuerdas,Guitarras acústicas 🪕,410.25
+21,Piano Portátil,Pianos 🎹,980
+22,Controlador MIDI 49,Teclados 🪗,175.6
+23,Monitores Estudio,Grabación y producción 🎤,349.95
+24,Audífonos In-Ear,Audífonos 🎧,89.9
+25,Clarinete Sib,Vientos maderas 🪈,310.45
+26,Boquilla Trompeta,Vientos metales 🎷,72.5
+27,Cajón Flamenco,Percusiones 🪇,145
+28,Stand Teclado,Accesorios 🎼,74.99
+29,Bajo 5 Cuerdas,Bajos eléctricos 🔉,580.3
+30,Guitarra Eléctrica Humbucker,Guitarras eléctricas 🎸,725
+31,Teclado Arreglador,Teclados 🪗,460.85
+32,Guitarra Electroacústica,Guitarras acústicas 🪕,365.2
+33,Preamplificador Tubo,Grabación y producción 🎤,240
+34,Mezcladora Analógica,Grabación y producción 🎤,185.75
+35,Audífonos Hi-Fi,Audífonos 🎧,210
+36,Bajo Acústico Preamp,Bajos acústicos 🎻,425.6
+37,Piano Vertical,Pianos 🎹,875
+38,Saxofón Tenor,Vientos maderas 🪈,995
+39,Fliscorno Latón,Vientos metales 🎷,610.2
+40,Set Congas,Percusiones 🪇,530.4
+41,Soporte Partituras,Accesorios 🎼,70
+42,Banqueta Piano,Accesorios 🎼,95.3
+43,Bajo Fretless,Bajos eléctricos 🔉,699.99
+44,Guitarra Hollow Body,Guitarras eléctricas 🎸,840.5
+45,Guitarra Clásica,Guitarras acústicas 🪕,510
+46,Teclado Producción,Teclados 🪗,120.6
+47,Controlador Pads,Grabación y producción 🎤,199
+48,Audífonos Abiertos,Audífonos 🎧,325.45
+49,Oboe Madera,Vientos maderas 🪈,890
+50,Corno Francés,Vientos metales 🎷,920.75
+51,Timbales Latinos,Percusiones 🪇,295
+52,Afinador Clip,Accesorios 🎼,75.25
+53,Cables Instrumento,Accesorios 🎼,88
+54,Guitarra Multi-Escala,Guitarras eléctricas 🎸,960.3
+55,Bajo Escala Corta,Bajos eléctricos 🔉,315.4
+56,Piano Pared,Pianos 🎹,999.99
+57,Guitarra Parlor,Guitarras acústicas 🪕,250.7
+58,Pedal Looper,Accesorios 🎼,165
+59,Caja Ritmos,Grabación y producción 🎤,430.8
+60,Audífonos Cerrados,Audífonos 🎧,145.2
+61,Fagot,Vientos maderas 🪈,940
+62,Tuba Marcha,Vientos metales 🎷,880.5
+63,Bombo Marcha,Percusiones 🪇,370
+64,Bajo Acústico 5c,Bajos acústicos 🎻,495.25
+65,Guitarra 7 Cuerdas,Guitarras eléctricas 🎸,680
+66,Sintetizador Analógico,Teclados 🪗,740.3
+67,Mini Piano,Pianos 🎹,915.6
+68,Guitarra Zurda,Guitarras acústicas 🪕,390
+69,Compresor Audio,Grabación y producción 🎤,520.4
+70,Software DAW,Grabación y producción 🎤,599
+71,Audífonos DJ,Audífonos 🎧,179.99
+72,Saxofón Soprano,Vientos maderas 🪈,550
+73,Boquilla Saxo,Vientos maderas 🪈,225.75
+74,Sordina Trompeta,Vientos metales 🎷,95
+75,Cuerdas Bajo,Accesorios 🎼,78.4
+76,Pedal Delay,Accesorios 🎼,135.5
+77,Set Bongos,Percusiones 🪇,185
+78,Guitarra Signature,Guitarras eléctricas 🎸,890.2
+79,Bajo Neck-Through,Bajos eléctricos 🔉,770
+80,Controlador MIDI 88,Teclados 🪗,245.9
+81,Guitarra Viaje,Guitarras acústicas 🪕,180.3
+82,Flauta Escolar,Vientos maderas 🪈,310
+83,Micrófono Cinta,Grabación y producción 🎤,465.7
+84,Audífonos Inalámbricos,Audífonos 🎧,280
+85,Piccolo,Vientos maderas 🪈,670.45
+86,Corneta Latón,Vientos metales 🎷,299
+87,Tarola Acero,Percusiones 🪇,215.8
+88,Bajo Fretless Acústico,Bajos acústicos 🎻,410
+89,Guitarra Floyd Rose,Guitarras eléctricas 🎸,745.5
+90,Piano Infantil,Pianos 🎹,220
+91,Soporte Guitarra,Accesorios 🎼,110.25
+92,Fuente Pedales,Accesorios 🎼,145
+93,Djembe Madera,Percusiones 🪇,195.3
+94,Guitarra Jumbo,Guitarras acústicas 🪕,560.8
+95,Sintetizador FM,Teclados 🪗,289
+96,Superficie Control,Grabación y producción 🎤,480
+97,Audífonos Mezcla,Audífonos 🎧,399.95
+98,Clarinete Bajo,Vientos maderas 🪈,990
+99,Boquilla Trombón,Vientos metales 🎷,115.6
+100,Batería Eléctrica,Percusiones 🪇,240.75
